@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distros Linux</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="css/aitor.css">
+    <link rel="script" href="js/aitor.js">
+    <script src="js/aitor.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img class="logo" src="img/logo.png" alt="Logo">
+            <h1>Distros Linux</h1>
+        </header>
+        <nav>
+            <h1>Índice</h1>
+            <ul>
+                <li class="caja"><button onclick="cambiarPagina('html/main.html');">Inicio</button></li>
+                <li class="caja"><button onclick="cambiarPaginaRandom();">Distro Aleatoria</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/ubuntu.html');">Ubuntu</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/arch.html');">Arch Linux</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/bazzite.html');">Bazzite</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/batocera.html');">Batocera</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/fedora.html');">Fedora</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/debian.html');">Debian</button></li>
+                <li class="caja"><button onclick="cambiarPagina('html/quiz.html');">Quiz de Distribuciones</button></li>
+            </ul>
+        </nav>
+        <main>
+            <iframe id="contenido" src="html/main.html"></iframe>
+        </main>
+        <footer>
+            <h1>Aitor Rodríguez García</h1>
+        </footer>
+    </div>
+</body>
+</html>

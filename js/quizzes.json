@@ -1,0 +1,272 @@
+{
+    "ubuntu": {
+        "nombre": "Ubuntu",
+        "preguntas": [
+            {
+                "pregunta": "¿En qué distribución se basa Ubuntu?",
+                "opciones": [
+                    "Debian",
+                    "Fedora",
+                    "Arch",
+                    "Gentoo"
+                ],
+                "respuesta_correcta": "Debian"
+            },
+            {
+                "pregunta": "¿Qué significa LTS en Ubuntu?",
+                "opciones": [
+                    "Long Term Support",
+                    "Linux Trusted System",
+                    "Lightweight Technical Setup",
+                    "Local Terminal Service"
+                ],
+                "respuesta_correcta": "Long Term Support"
+            },
+            {
+                "pregunta": "¿Cuál es el entorno de escritorio predeterminado de Ubuntu (versión estándar)?",
+                "opciones": [
+                    "GNOME",
+                    "KDE",
+                    "XFCE",
+                    "Cinnamon"
+                ],
+                "respuesta_correcta": "GNOME"
+            },
+            {
+                "pregunta": "¿Qué comando se usa en Ubuntu para actualizar la lista de paquetes?",
+                "opciones": [
+                    "apt update",
+                    "yum update",
+                    "pacman -Syu",
+                    "zypper refresh"
+                ],
+                "respuesta_correcta": "apt update"
+            }
+        ]
+    },
+    "arch": {
+        "nombre": "Arch Linux",
+        "preguntas": [
+            {
+                "pregunta": "¿Cuál es la filosofía principal de Arch Linux?",
+                "opciones": [
+                    "KISS (Keep It Simple, Stupid)",
+                    "User-friendly out of the box",
+                    "Máxima estabilidad",
+                    "Cero configuración"
+                ],
+                "respuesta_correcta": "KISS (Keep It Simple, Stupid)"
+            },
+            {
+                "pregunta": "¿Qué tipo de modelo de actualización utiliza Arch Linux?",
+                "opciones": [
+                    "Rolling Release",
+                    "LTS fija",
+                    "Versiones semestrales",
+                    "Actualizaciones mensuales"
+                ],
+                "respuesta_correcta": "Rolling Release"
+            },
+            {
+                "pregunta": "¿Cuál es el gestor de paquetes oficial de Arch Linux?",
+                "opciones": [
+                    "pacman",
+                    "apt",
+                    "yum",
+                    "zypper"
+                ],
+                "respuesta_correcta": "pacman"
+            },
+            {
+                "pregunta": "¿Qué es el AUR en Arch Linux?",
+                "opciones": [
+                    "Arch User Repository",
+                    "Advanced Update Repository",
+                    "Automatic Upgrade Routine",
+                    "Architecture Universal Repo"
+                ],
+                "respuesta_correcta": "Arch User Repository"
+            }
+        ]
+    },
+    "debian": {
+        "nombre": "Debian",
+        "preguntas": [
+            {
+                "pregunta": "¿Cuál es el compromiso principal de Debian?",
+                "opciones": [
+                    "Software libre",
+                    "Máxima velocidad",
+                    "Interfaz gráfica obligatoria",
+                    "Solo para servidores"
+                ],
+                "respuesta_correcta": "Software libre"
+            },
+            {
+                "pregunta": "¿Cuál es el gestor de paquetes predeterminado de Debian?",
+                "opciones": [
+                    "APT",
+                    "Pacman",
+                    "YUM",
+                    "Zypper"
+                ],
+                "respuesta_correcta": "APT"
+            },
+            {
+                "pregunta": "¿Con qué frecuencia publica Debian nuevas versiones estables?",
+                "opciones": [
+                    "Aproximadamente cada 2 años",
+                    "Cada 6 meses",
+                    "Anualmente",
+                    "Cada 3 años"
+                ],
+                "respuesta_correcta": "Aproximadamente cada 2 años"
+            },
+            {
+                "pregunta": "¿En cuál de estas distribuciones se basa Ubuntu?",
+                "opciones": [
+                    "Debian",
+                    "Fedora",
+                    "Arch",
+                    "Red Hat"
+                ],
+                "respuesta_correcta": "Debian"
+            }
+        ]
+    },
+    "fedora": {
+        "nombre": "Fedora",
+        "preguntas": [
+            {
+                "pregunta": "¿Quién patrocina el desarrollo de Fedora?",
+                "opciones": [
+                    "Red Hat",
+                    "Canonical",
+                    "SUSE",
+                    "La comunidad independiente"
+                ],
+                "respuesta_correcta": "Red Hat"
+            },
+            {
+                "pregunta": "¿Cuál es el gestor de paquetes de Fedora?",
+                "opciones": [
+                    "DNF (Dandified YUM)",
+                    "APT",
+                    "Pacman",
+                    "Zypper"
+                ],
+                "respuesta_correcta": "DNF (Dandified YUM)"
+            },
+            {
+                "pregunta": "¿Qué versión de Fedora es una versión estable de largo plazo?",
+                "opciones": [
+                    "RHEL (basado en versiones de Fedora anteriores)",
+                    "Fedora LTS",
+                    "Fedora Server",
+                    "Fedora Workstation"
+                ],
+                "respuesta_correcta": "RHEL (basado en versiones de Fedora anteriores)"
+            },
+            {
+                "pregunta": "¿Cuál es el ciclo de vida típico de una versión de Fedora?",
+                "opciones": [
+                    "13 meses",
+                    "5 años",
+                    "2 años",
+                    "6 meses"
+                ],
+                "respuesta_correcta": "13 meses"
+            }
+        ]
+    },
+    "bazzite": {
+        "nombre": "Bazzite",
+        "preguntas": [
+            {
+                "pregunta": "¿En cuál de estas distribuciones se basa Bazzite?",
+                "opciones": [
+                    "Fedora",
+                    "Ubuntu",
+                    "Arch",
+                    "Debian"
+                ],
+                "respuesta_correcta": "Fedora"
+            },
+            {
+                "pregunta": "¿Cuál es el caso de uso principal de Bazzite?",
+                "opciones": [
+                    "Gaming y entretenimiento",
+                    "Servidores empresariales",
+                    "Educación y desarrollo",
+                    "IoT y dispositivos embebidos"
+                ],
+                "respuesta_correcta": "Gaming y entretenimiento"
+            },
+            {
+                "pregunta": "¿A qué proyecto está vinculado Bazzite?",
+                "opciones": [
+                    "Universal Blue",
+                    "OpenStack",
+                    "Kubernetes",
+                    "Docker Swarm"
+                ],
+                "respuesta_correcta": "Universal Blue"
+            },
+            {
+                "pregunta": "¿Qué tecnología de contenedores utiliza Bazzite?",
+                "opciones": [
+                    "OCI (Open Container Initiative)",
+                    "LXC",
+                    "QEMU",
+                    "VirtualBox"
+                ],
+                "respuesta_correcta": "OCI (Open Container Initiative)"
+            }
+        ]
+    },
+    "batocera": {
+        "nombre": "Batocera",
+        "preguntas": [
+            {
+                "pregunta": "¿Cuál es el propósito principal de Batocera?",
+                "opciones": [
+                    "Crear un sistema operativo retro gaming",
+                    "Servidor de base de datos",
+                    "Sistema de escritorio empresarial",
+                    "Desarrollo de software embebido"
+                ],
+                "respuesta_correcta": "Crear un sistema operativo retro gaming"
+            },
+            {
+                "pregunta": "¿En cuál de estas distribuciones se basa Batocera?",
+                "opciones": [
+                    "Linux (distribución independiente optimizada)",
+                    "Ubuntu",
+                    "Fedora",
+                    "Arch"
+                ],
+                "respuesta_correcta": "Linux (distribución independiente optimizada)"
+            },
+            {
+                "pregunta": "¿Qué emuladores puede ejecutar Batocera?",
+                "opciones": [
+                    "Múltiples emuladores de consolas retro",
+                    "Solo emuladores de Nintendo",
+                    "Solo emuladores de Sega",
+                    "Únicamente arcade clásico"
+                ],
+                "respuesta_correcta": "Múltiples emuladores de consolas retro"
+            },
+            {
+                "pregunta": "¿Cuál es el sistema de archivos predeterminado en Batocera?",
+                "opciones": [
+                    "Basado en Linux con particiones optimizadas",
+                    "NTFS",
+                    "FAT32",
+                    "HFS+"
+                ],
+                "respuesta_correcta": "Basado en Linux con particiones optimizadas"
+            }
+        ]
+    }
+}

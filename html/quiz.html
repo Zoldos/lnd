@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Distribuciones Linux</title>
+    <link rel="stylesheet" href="../css/aitor.css">
+    <script src="../js/aitor.js"></script>
+</head>
+<body onload="inicializarQuiz()">
+<h1>Quiz - Distribuciones Linux</h1>
+<p>Selecciona una distribución para comenzar el quiz. Elige la respuesta correcta para cada pregunta y pulsa <strong>Verificar</strong>.</p>
+<div class="selector-distro">
+    <label for="distribuciones">Elige una distribución:</label>
+    <select id="distribuciones" onchange="cambiarDistro(this.value)">
+        <option value="ubuntu">Ubuntu</option>
+        <option value="arch">Arch Linux</option>
+        <option value="debian">Debian</option>
+        <option value="fedora">Fedora</option>
+        <option value="bazzite">Bazzite</option>
+        <option value="batocera">Batocera</option>
+    </select>
+</div>
+<div class="quiz-form">
+    <div id="quizForm">
+        <p>Cargando quiz...</p>
+    </div>
+    <div id="resultados" class="resultados"></div>
+</div>
+</body>
+</html>
